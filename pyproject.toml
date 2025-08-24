@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "pharma-papers-cli"
+version = "0.1.0"
+description = "Fetch PubMed research papers with pharma/biotech author affiliations."
+authors = ["Your Name <your_email@example.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.8,<4.0"
+biopython = "*"
+
+[tool.poetry.scripts]
+get-papers-list = "main:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
